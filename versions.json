@@ -1,0 +1,9 @@
+{
+    "os_core": "1.0.0",
+    "tools": {
+        "ide": "1.0.0",
+        "hacking_toolkit": "1.0.0",
+        "gaming_module": "1.0.0"
+    },
+    "plugins": {}
+}
